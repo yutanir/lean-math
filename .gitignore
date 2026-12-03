@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.lean-math/
+.lake/
+sources/
+.env

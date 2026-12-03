@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lean-math",
+  "version": "0.1.0",
+  "description": "Lean 4 と Mathlib を用いて数学の定義・定理・証明を確認し、検証範囲を明示して解説する。",
+  "license": "CC0-1.0"
+}
